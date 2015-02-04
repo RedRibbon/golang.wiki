@@ -66,8 +66,10 @@
 
 ### Sublime Text
 * [GoSublime](https://github.com/DisposaBoy/GoSublime)
+
 ### Atom
 * [go-plus](https://github.com/joefitzgerald/go-plus)
+
 ### Vim
 * [vim-as-golang-ide](http://farazdagi.com/blog/2015/vim-as-golang-ide/)
 
