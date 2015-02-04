@@ -19,6 +19,7 @@
 * [goPM](https://github.com/gpmgo/gopm)
 * [learnGo](http://learnxinyminutes.com/docs/ko-kr/go-kr/)
 * [여기도 참고](http://www.gonuts.kr/search/label/Go)
+* [Object oriented programming in go](http://www.slideshare.net/JaehueJang/object-oriented-programming-in-go)
 
 ## Go Community
 * [g+](https://plus.google.com/u/0/communities/115721275599816202991)
