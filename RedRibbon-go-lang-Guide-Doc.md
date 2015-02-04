@@ -73,6 +73,9 @@
 ### Vim
 * [vim-as-golang-ide](http://farazdagi.com/blog/2015/vim-as-golang-ide/)
 
+### IntelliJ
+* 준비중..
+
 ## go git get
 * go get 명령어를 이용하여 오픈소스 프로젝트를 로컬에 설치하는 명령어
 * go get github.com/ 다운받을 오픈소스 프로젝트 경로
